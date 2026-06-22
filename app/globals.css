@@ -10,6 +10,31 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Ludo board palette */
+  --color-ludo-blue: #2f7fd4;
+  --color-ludo-blue-dark: #1a5fa8;
+  --color-ludo-blue-star: #5aa8f0;
+
+  --color-ludo-yellow: #e8b820;
+  --color-ludo-yellow-dark: #c99a10;
+  --color-ludo-yellow-star: #f5d040;
+
+  --color-ludo-red: #e04545;
+  --color-ludo-red-dark: #b83030;
+  --color-ludo-red-star: #f06868;
+
+  --color-ludo-green: #3cb85a;
+  --color-ludo-green-dark: #2a9a45;
+  --color-ludo-green-star: #5fd47a;
+
+  --color-ludo-frame: #f0c020;
+  --color-ludo-frame-dark: #d4a810;
+  --color-ludo-surface: #ececec;
+  --color-ludo-path: #f8f8f8;
+  --color-ludo-center: #f0f0f0;
+  --color-ludo-game-bg: #0b1a30;
+  --color-ludo-token-shadow: #1a1a2e;
 }
 
 @media (prefers-color-scheme: dark) {
